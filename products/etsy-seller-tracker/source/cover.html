@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><style>
+body{margin:0;width:1500px;height:1200px;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#5B2C3F,#D96C3D);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
+h1{font-size:64px;margin:0 0 8px;letter-spacing:-1px;text-align:center}
+.sub{font-size:28px;opacity:.9;margin-bottom:40px}
+.card{background:#fff;color:#5B2C3F;border-radius:18px;width:1260px;padding:36px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:28px}
+.k{background:#FBEDE6;border-radius:10px;padding:16px;text-align:center}
+.k b{display:block;font-size:15px;color:#D96C3D;text-transform:uppercase;margin-bottom:8px}
+.k span{font-size:30px;font-weight:700}
+.chart{display:flex;align-items:flex-end;gap:18px;height:300px;border-bottom:2px solid #ccd;padding:0 10px}
+.m{flex:1;display:flex;flex-direction:column;align-items:center}
+.bars{display:flex;gap:4px;align-items:flex-end;height:270px}
+.i{width:28px;background:#D96C3D;border-radius:4px 4px 0 0}.e{width:28px;background:#5B2C3F;border-radius:4px 4px 0 0}
+.lbl{font-size:15px;color:#667;margin-top:6px}
+.leg{margin-top:34px;font-size:16px;color:#667}.leg i{display:inline-block;width:14px;height:14px;margin:0 6px 0 18px;vertical-align:middle}
+.feat{display:flex;gap:26px;margin-top:40px;font-size:26px;font-weight:700}
+.feat div{background:rgba(255,255,255,.15);padding:14px 24px;border-radius:40px}
+</style></head><body>
+<h1>Etsy Seller Profit Tracker</h1>
+<div class="sub">Excel · Google Sheets · Numbers — instant download</div>
+<div class="card">
+<div class="kpis">
+<div class="k"><b>Gross sales</b><span>$31,480</span></div>
+<div class="k"><b>Etsy fees</b><span>$3,210</span></div>
+<div class="k"><b>Net profit</b><span>$14,860</span></div>
+<div class="k"><b>Orders</b><span>1,124</span></div>
+<div class="k"><b>Goal</b><span>74%</span></div>
+</div>
+<div class="chart" id="c"></div>
+<div class="leg"><i style="background:#D96C3D"></i>Gross sales <i style="background:#5B2C3F"></i>Net profit</div>
+</div>
+<div class="feat"><div>✓ Fees calculated per order</div><div>✓ Pricing calculator</div><div>✓ Best-seller ranking</div></div>
+<script>
+const inc=[1.9,1.6,2.0,2.1,2.3,2.2,2.0,2.4,2.6,3.1,4.3,5.0],ex=[0.85,0.7,0.95,1.0,1.1,1.05,0.9,1.15,1.25,1.5,2.1,2.4],m="JFMAMJJASOND";
+c.innerHTML=inc.map((v,i)=>`<div class="m"><div class="bars"><div class="i" style="height:${v*50}px"></div><div class="e" style="height:${ex[i]*50}px"></div></div><div class="lbl">${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][i]}</div></div>`).join("");
+</script></body></html>
